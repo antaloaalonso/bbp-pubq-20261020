@@ -1,0 +1,7 @@
+name: actB
+description: inner dependency
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "ACTB_CODE_VERSION=1"
