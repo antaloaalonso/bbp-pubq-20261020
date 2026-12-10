@@ -1,0 +1,8 @@
+name: compA
+description: outer composite that uses actB from main
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "COMPA_CODE_VERSION=1"
+    - uses: antaloaalonso/bbp-pubq-20261020/actB@main
